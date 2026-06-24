@@ -47,7 +47,7 @@ plugins {
     id("org.gradle.toolchains.foojay-resolver-convention")
 }
 
-rootProject.name = "EUDI Wallet"
+rootProject.name = "Meeco EUDI Wallet"
 include(":app")
 include(":business-logic")
 include(":ui-logic")
