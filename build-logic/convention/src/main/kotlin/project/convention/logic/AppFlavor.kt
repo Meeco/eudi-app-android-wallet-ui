@@ -33,8 +33,19 @@ enum class AppFlavor(
     val applicationIdSuffix: String? = null,
     val applicationNameSuffix: String? = null
 ) {
-    Dev(FlavorDimension.contentType, applicationIdSuffix = ".dev"),
-    Demo(FlavorDimension.contentType)
+    Dev(
+        dimension = FlavorDimension.contentType,
+        applicationIdSuffix = ".dev",
+        applicationNameSuffix = " Dev"
+    ),
+    Demo(
+        dimension = FlavorDimension.contentType,
+        applicationIdSuffix = ".demo",
+        applicationNameSuffix = " Demo"
+    ),
+    Prod(
+        dimension = FlavorDimension.contentType
+    )
 }
 
 fun Project.configureFlavors(
